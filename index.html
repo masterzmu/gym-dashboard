@@ -806,14 +806,20 @@
     <section class="card span-2">
       <h2><span class="dot"></span> Paino</h2>
       <div class="weight-hero">
-        <div><span class="kg">81,7</span> <span class="unit">kg</span></div>
-        <div class="sub">to 3.12.2026 · +0,9 kg vs 2.11. · vyötärö ei mitattu</div>
+        <div><span class="kg">82,3</span> <span class="unit">kg</span></div>
+        <div class="sub">to 10.12.2026 · +0,6 kg vs 3.12. · vyötärö ei mitattu</div>
       </div>
       <div class="table-scroll"><table class="meas">
         <thead>
           <tr><th>Pvm</th><th>Paino</th><th>Vyötärö</th><th>Huomio</th></tr>
         </thead>
         <tbody>
+          <tr>
+            <td>to 10.12.2026</td>
+            <td>82,3 kg</td>
+            <td>–</td>
+            <td>Aamu ~08:08 · +0,6 kg vs 3.12. · vyötärö ei mitattu</td>
+          </tr>
           <tr>
             <td>to 3.12.2026</td>
             <td>81,7 kg</td>
@@ -857,7 +863,7 @@
       <div class="chart-grid">
         <div class="chart-card">
           <h3>Painokäyrä</h3>
-          <p class="chart-subtitle">kg · mittaukset 27.9., 5.10., 13.10., 22.10., 2.11. ja 3.12.2026, muu on projekti</p>
+          <p class="chart-subtitle">kg · mittaukset 27.9., 5.10., 13.10., 22.10., 2.11., 3.12. ja 10.12.2026, muu on projekti</p>
           <div class="chart-box"><canvas id="weightChart" aria-label="Painon mitattu piste ja projekti"></canvas></div>
         </div>
         <div class="chart-card">
@@ -2078,7 +2084,7 @@
   </div>
 
   <footer>
-    Data: loki.md · tila.json · ohjelma.md · mittaukset.md · Päivitetty 9.12.2026
+    Data: loki.md · tila.json · ohjelma.md · mittaukset.md · Päivitetty 10.12.2026
   </footer>
 
 </div>
@@ -2131,9 +2137,9 @@
 
     new Chart(document.getElementById('weightChart'), {
       type: 'line',
-      data: { labels: ['27.9.', '5.10.', '13.10.', '22.10.', '2.11.', '3.12.', '17.12.', '31.12.'], datasets: [
-        measuredDataset([79.8, 80.4, 79.8, 81.4, 80.8, 81.7, null, null]),
-        projectedDataset([null, null, null, null, null, 81.7, 81.6, 81.5])
+      data: { labels: ['27.9.', '5.10.', '13.10.', '22.10.', '2.11.', '3.12.', '10.12.', '17.12.', '31.12.'], datasets: [
+        measuredDataset([79.8, 80.4, 79.8, 81.4, 80.8, 81.7, 82.3, null, null]),
+        projectedDataset([null, null, null, null, null, null, 82.3, 82.2, 82.1])
       ] },
       options: baseOptions('kg', 79.2, 0.2)
     });
