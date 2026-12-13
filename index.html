@@ -310,6 +310,13 @@
   .weight-hero .unit { font-size: 1.1rem; color: var(--muted); font-weight: 600; }
   .weight-hero .sub { font-size: 0.82rem; color: var(--muted); margin-top: 0.35rem; }
 
+  .comp-head { font-size: 0.82rem; color: var(--text-dim); font-weight: 600; margin: 1rem 0 0.5rem; }
+  .comp-head span { color: var(--muted); font-weight: 400; font-size: 0.74rem; }
+  .comp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; margin-bottom: 1.1rem; }
+  .comp-tile { min-width: 0; background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 0.6rem 0.7rem; }
+  .comp-tile .l { font-size: 0.72rem; color: var(--muted); }
+  .comp-tile .v { font-size: 1.15rem; font-weight: 700; color: var(--text); margin: 0.1rem 0; white-space: nowrap; }
+  .comp-tile .dl { font-size: 0.72rem; color: var(--text-dim); }
   table.meas {
     width: 100%;
     border-collapse: collapse;
@@ -546,6 +553,7 @@
   .ppl-table td.wk { white-space: normal; overflow-wrap: break-word; }
   .ppl-table .chip { white-space: nowrap; }
   @media (max-width: 600px) {
+    .comp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     table.meas, table.meas tbody { display: block; width: 100%; }
     table.meas thead { display: none; }
     table.meas tr {
@@ -817,8 +825,17 @@
     <section class="card span-2">
       <h2><span class="dot"></span> Paino</h2>
       <div class="weight-hero">
-        <div><span class="kg">82,3</span> <span class="unit">kg</span></div>
-        <div class="sub">to 10.12.2026 · +0,6 kg vs 3.12. · vyötärö ei mitattu</div>
+        <div><span class="kg">82,8</span> <span class="unit">kg</span></div>
+        <div class="sub">la 12.12.2026 klo 12:56 · Withings · päivämittaus (ei aamupaino) · viimeisin aamupaino to 10.12. 82,3 kg · vyötärö ei mitattu</div>
+      </div>
+      <div class="comp-head">Kehonkoostumus · Withings · to 10.12.2026 klo 08:08 <span>(muutos vs 27.9., ensimmäinen kehonkoostumusmittaus)</span></div>
+      <div class="comp-grid">
+        <div class="comp-tile"><div class="l">Rasvaprosentti</div><div class="v">28,7 %</div><div class="dl">+1,8 %-yks. vs 27.9.</div></div>
+        <div class="comp-tile"><div class="l">Lihasmassa</div><div class="v">55,7 kg</div><div class="dl">+0,3 kg vs 27.9.</div></div>
+        <div class="comp-tile"><div class="l">Rasvamassa</div><div class="v">23,6 kg</div><div class="dl">+2,1 kg vs 27.9.</div></div>
+        <div class="comp-tile"><div class="l">Rasvaton massa</div><div class="v">58,6 kg</div><div class="dl">+0,3 kg vs 27.9.</div></div>
+        <div class="comp-tile"><div class="l">Luumassa</div><div class="v">2,97 kg</div><div class="dl">+0,03 kg vs 27.9.</div></div>
+        <div class="comp-tile"><div class="l">Nestemassa</div><div class="v">41,1 kg</div><div class="dl">+0,6 kg vs 27.9.</div></div>
       </div>
       <div class="table-scroll"><table class="meas">
         <thead>
@@ -826,61 +843,95 @@
         </thead>
         <tbody>
           <tr>
-            <td>to 10.12.2026</td>
+            <td>la 12.12.2026 12:56</td>
+            <td>82,8 kg</td>
+            <td>–</td>
+            <td>Päivämittaus (klo 12 jälkeen, ei aamupaino) · vyötärö ei mitattu</td>
+          </tr>
+          <tr>
+            <td>to 10.12.2026 08:08</td>
             <td>82,3 kg</td>
             <td>–</td>
-            <td>Aamu ~08:08 · +0,6 kg vs 3.12. · vyötärö ei mitattu</td>
+            <td>Aamu ~08:08 · +0,6 kg vs 3.12. · vyötärö ei mitattu · rasva 28,7 % · lihas 55,7 kg · rasvamassa 23,6 kg</td>
           </tr>
           <tr>
-            <td>to 3.12.2026</td>
+            <td>to 3.12.2026 08:06</td>
             <td>81,7 kg</td>
             <td>–</td>
-            <td>Aamu · +0,9 kg vs 2.11. · vyötärö ei mitattu</td>
+            <td>Aamu · +0,9 kg vs 2.11. · vyötärö ei mitattu · rasva 27,8 % · lihas 56,0 kg · rasvamassa 22,7 kg</td>
           </tr>
           <tr>
-            <td>ma 2.11.2026</td>
-            <td>80,8 kg</td>
+            <td>pe 20.11.2026 08:30</td>
+            <td>82,4 kg</td>
             <td>–</td>
-            <td>Aamu · −0,6 kg vs 22.10. · vyötärö ei mitattu</td>
+            <td>Aamu · vyötärö ei mitattu</td>
           </tr>
           <tr>
-            <td>to 22.10.2026</td>
-            <td>81,4 kg</td>
+            <td>la 7.11.2026 08:59</td>
+            <td>81,1 kg</td>
             <td>–</td>
-            <td>Aamu ~08:10 · edellisen illan suolapähkinät (150 g) voivat nostaa nestepainoa · vyötärö ei mitattu</td>
+            <td>Aamu · vyötärö ei mitattu</td>
           </tr>
           <tr>
-            <td>ti 13.10.2026</td>
+            <td>ma 2.11.2026 08:07</td>
+            <td>80,9 kg</td>
+            <td>–</td>
+            <td>Aamu · −0,6 kg vs 22.10. · vyötärö ei mitattu · käsin kirjattu 80,8 kg · rasva 26,2 % · lihas 56,7 kg · rasvamassa 21,2 kg</td>
+          </tr>
+          <tr>
+            <td>to 22.10.2026 08:07</td>
+            <td>81,7 kg</td>
+            <td>–</td>
+            <td>Aamu ~08:10 · edellisen illan suolapähkinät (150 g) voivat nostaa nestepainoa · vyötärö ei mitattu · käsin kirjattu 81,4 kg</td>
+          </tr>
+          <tr>
+            <td>ti 13.10.2026 08:04</td>
             <td>79,8 kg</td>
             <td>–</td>
             <td>Aamu · vyötärö ei mitattu</td>
           </tr>
           <tr>
-            <td>ma 5.10.2026</td>
+            <td>ma 5.10.2026 08:17</td>
             <td>80,4 kg</td>
             <td>–</td>
             <td>Vyötärö ei mitattu</td>
           </tr>
           <tr>
-            <td>su 27.9.2026</td>
+            <td>su 4.10.2026 12:43</td>
+            <td>80,7 kg</td>
+            <td>–</td>
+            <td>Päivämittaus (klo 12 jälkeen, ei aamupaino) · vyötärö ei mitattu</td>
+          </tr>
+          <tr>
+            <td>su 27.9.2026 10:40</td>
             <td>79,8 kg</td>
             <td>95 cm</td>
-            <td>Ensimmäinen kirjattu mittaus</td>
+            <td>Ensimmäinen kirjattu mittaus · rasva 26,9 % · lihas 55,4 kg · rasvamassa 21,5 kg</td>
           </tr>
         </tbody>
       </table></div>
-      <p style="font-size:0.78rem;color:var(--muted);margin-top:0.7rem;">Mittaus ~2 vk välein aamulla, samoin ehdoin. Tavoite: suunta, ei päivittäinen heilahtelu.</p>
-      <p class="chart-note" style="margin-top:1rem;">Katkoviivat = esikatselu / projekti — korvautuvat uusilla mittauksilla.</p>
+      <p style="font-size:0.78rem;color:var(--muted);margin-top:0.7rem;">Lähde: Withings-vaaka (11 punnitusta 21.9.2026 alkaen; kehonkoostumus 4 mittausta, vain niistä joissa vaaka sai impedanssin). Tavoite: suunta, ei päivittäinen heilahtelu. Ontto piste käyrässä = mittaus klo 12 jälkeen.</p>
+      <p class="chart-note" style="margin-top:1rem;">Vyötärökäyrän katkoviivat = esikatselu / projekti — korvautuvat uusilla mittauksilla. Paino- ja kehonkoostumuskäyrät ovat Withings-mittauksia (ei projektiota).</p>
       <div class="chart-grid">
         <div class="chart-card">
           <h3>Painokäyrä</h3>
-          <p class="chart-subtitle">kg · mittaukset 27.9., 5.10., 13.10., 22.10., 2.11., 3.12. ja 10.12.2026, muu on projekti</p>
-          <div class="chart-box"><canvas id="weightChart" aria-label="Painon mitattu piste ja projekti"></canvas></div>
+          <p class="chart-subtitle">kg · Withings 27.9.–12.12.2026 · 11 mittausta</p>
+          <div class="chart-box"><canvas id="weightChart" aria-label="Paino, Withings-mittaukset"></canvas></div>
         </div>
         <div class="chart-card">
           <h3>Vyötärökäyrä</h3>
           <p class="chart-subtitle">cm · mittaus 27.9.2026, muu on projekti</p>
           <div class="chart-box"><canvas id="waistChart" aria-label="Vyötärön mitattu piste ja projekti"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>Rasvaprosentti</h3>
+          <p class="chart-subtitle">% · Withings · 4 mittausta (27.9.–10.12.)</p>
+          <div class="chart-box"><canvas id="fatChart" aria-label="Rasvaprosentti, Withings"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>Lihasmassa</h3>
+          <p class="chart-subtitle">kg · Withings · 4 mittausta (27.9.–10.12.)</p>
+          <div class="chart-box"><canvas id="muscleChart" aria-label="Lihasmassa, Withings"></canvas></div>
         </div>
       </div>
     </section>
@@ -2121,7 +2172,7 @@
   </div>
 
   <footer>
-    Data: loki.md · tila.json · ohjelma.md · mittaukset.md · Päivitetty 11.12.2026
+    Data: loki.md · tila.json · ohjelma.md · mittaukset.md · Päivitetty 13.12.2026
   </footer>
 
 </div>
@@ -2172,14 +2223,36 @@
       spanGaps: true
     });
 
-    new Chart(document.getElementById('weightChart'), {
-      type: 'line',
-      data: { labels: ['27.9.', '5.10.', '13.10.', '22.10.', '2.11.', '3.12.', '10.12.', '17.12.', '31.12.'], datasets: [
-        measuredDataset([79.8, 80.4, 79.8, 81.4, 80.8, 81.7, 82.3, null, null]),
-        projectedDataset([null, null, null, null, null, null, 82.3, 82.2, 82.1])
-      ] },
-      options: baseOptions('kg', 79.2, 0.2)
-    });
+    // Withings-based charts (data from withings_data.json via withings_sync.py); x = days since 21.9.2026
+    const wxLabel = (v) => { const dt = new Date(2026, 8, 21 + Math.round(v)); return `${dt.getDate()}.${dt.getMonth() + 1}.`; };
+    const withingsChart = (id, pts, unit, min, max, step, dec) => {
+      const o = baseOptions(unit, min, step);
+      o.plugins.legend.display = false;
+      o.interaction = { mode: 'nearest', axis: 'x', intersect: false };
+      o.scales.x = {
+        type: 'linear', min: 0, max: 84,
+        grid: { color: colors.grid },
+        ticks: { color: colors.text, maxRotation: 0, font: { size: 10 }, stepSize: 14, callback: (v) => wxLabel(v) }
+      };
+      o.scales.y.max = max;
+      o.plugins.tooltip = { callbacks: {
+        title: (items) => items[0].raw.t,
+        label: (c) => `${String(c.raw.y.toFixed(dec)).replace('.', ',')} ${unit}`
+      } };
+      return new Chart(document.getElementById(id), {
+        type: 'line',
+        data: { datasets: [{
+          label: 'Withings', data: pts, parsing: { xAxisKey: 'x', yAxisKey: 'y' },
+          borderColor: colors.measured, backgroundColor: colors.measured, borderWidth: 2, tension: 0,
+          pointRadius: 5, pointHoverRadius: 7, pointBorderWidth: 2, pointBorderColor: colors.measured,
+          pointBackgroundColor: pts.map((p) => (p.noon ? '#10131a' : colors.measured))
+        }] },
+        options: o
+      });
+    };
+    withingsChart('weightChart', [{"x":6.444,"y":79.83,"t":"su 27.9. klo 10:40","noon":false},{"x":13.53,"y":80.66,"t":"su 4.10. klo 12:43","noon":true},{"x":14.345,"y":80.4,"t":"ma 5.10. klo 08:17","noon":false},{"x":22.336,"y":79.85,"t":"ti 13.10. klo 08:04","noon":false},{"x":31.338,"y":81.67,"t":"to 22.10. klo 08:07","noon":false},{"x":42.338,"y":80.91,"t":"ma 2.11. klo 08:07","noon":false},{"x":47.374,"y":81.12,"t":"la 7.11. klo 08:59","noon":false},{"x":60.354,"y":82.37,"t":"pe 20.11. klo 08:30","noon":false},{"x":73.338,"y":81.73,"t":"to 3.12. klo 08:06","noon":false},{"x":80.339,"y":82.29,"t":"to 10.12. klo 08:08","noon":false},{"x":82.539,"y":82.8,"t":"la 12.12. klo 12:56","noon":true}], 'kg', 79, 84, 1, 1);
+    withingsChart('fatChart', [{"x":6.444,"y":26.9,"t":"su 27.9. klo 10:40","noon":false},{"x":42.338,"y":26.2,"t":"ma 2.11. klo 08:07","noon":false},{"x":73.338,"y":27.8,"t":"to 3.12. klo 08:06","noon":false},{"x":80.339,"y":28.7,"t":"to 10.12. klo 08:08","noon":false}], '%', 25, 30, 1, 1);
+    withingsChart('muscleChart', [{"x":6.444,"y":55.38,"t":"su 27.9. klo 10:40","noon":false},{"x":42.338,"y":56.68,"t":"ma 2.11. klo 08:07","noon":false},{"x":73.338,"y":56.05,"t":"to 3.12. klo 08:06","noon":false},{"x":80.339,"y":55.66,"t":"to 10.12. klo 08:08","noon":false}], 'kg', 54, 58, 1, 2);
 
     new Chart(document.getElementById('waistChart'), {
       type: 'line',
